@@ -73,9 +73,19 @@ with tri_tab:
 
             llm = Claude(settings.model, settings.effort)
         triager = Triager(llm, settings.batch_size, WORST_CASE_USD * 2)
+        batch = [(f"M{i + 1:02d}", x) for i, x in enumerate(lines)]
         with st.spinner("Triaging..."):
-            out = triager.triage([(f"M{i + 1:02d}", x) for i, x in enumerate(lines)])
-        if can_live:
+            try:
+                out = triager.triage(batch)
+            except Exception as e:  # model unavailable: bad key, outage, rate limit
+                st.warning(
+                    f"The live model could not be reached ({type(e).__name__}), so the rules "
+                    "(screen and keywords) triaged these instead."
+                )
+                llm = None
+                triager = Triager(None)
+                out = triager.triage(batch)
+        if llm:
             daily.record(triager.stats.cost_usd)
             st.session_state["runs"] += 1
         escalated = [t for t in out if t.safeguarding]

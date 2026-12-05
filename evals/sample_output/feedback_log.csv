@@ -1,0 +1,241 @@
+id,received_on,channel,language,category,urgency,safeguarding,escalated_by,screen_signals,team,reply,reply_flags,sent_to_model
+M001,2026-11-05,hotline,sw,targeting_eligibility,medium,false,"","",MEAL / targeting,"Asante sana kwa ujumbe wako, mama. Tumepokea malalamiko yako kuhusu orodha ya walengwa. Timu husika itakufuatilia hivi karibuni.","",true
+M002,2026-11-19,sms,sw,service_quality,high,false,"","",Programme / payments,"Pole sana kwa usumbufu huu, mama. Tumepokea ujumbe wako kuhusu malipo ya mwezi huu. Timu husika itakufuatilia haraka na kukujulisha.","",true
+M003,2026-11-28,sms,mixed,information_request,low,false,"","",Community engagement,Asante kwa ujumbe wako. Timu husika itakujibu kuhusu tarehe ya malipo yajayo. Tafadhali subiri kidogo.,"",true
+M004,2026-11-26,hotline,en,service_quality,medium,false,"","",Programme / payments,Thank you for telling us about your experience at the Homa Bay pay point. We are sorry for the delay and the trouble it causes you. The right team will follow up with you.,"",true
+M005,2026-11-25,hotline,en,information_request,low,false,"","",Community engagement,"Asante sana kwa kutuuliza, dada. Timu husika itakujibu kuhusu masharti ya kujiunga, nyaraka zinazohitajika na mahali pa kujiandikisha. Tunakushukuru.","",true
+M006,2026-11-03,hotline,sw,targeting_eligibility,medium,false,"","",MEAL / targeting,"Asante kwa kuwasiliana nasi, mama. Tumepokea swali lako kuhusu orodha ya walengwa na binti yako. Timu husika itakufuatilia na kukupa maelezo.","",true
+M007,2026-11-09,whatsapp,mixed,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M008,2026-11-04,sms,mixed,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M009,2026-11-16,hotline,sw,appreciation,low,false,"","",Community engagement,"Asante sana kwa maneno yako mazuri, mama. Tumefurahi kusikia biashara yako imeimarika. Tutamfikishia shukrani zako afisa wa shamba.","",true
+M010,2026-11-25,whatsapp,mixed,staff_conduct,medium,false,"","",Programme manager,"Asante kwa kutueleza, dada. Tumepokea malalamiko yako kuhusu tabia ya afisa wa shamba wa Kisumu. Timu husika itayafuatilia.","",true
+M011,2026-11-15,whatsapp,sw,appreciation,low,false,"","",Community engagement,"Asante sana kwa shukrani zako, mama. Tunafurahi kwamba msaada umesaidia familia yako. Mungu akubariki pia.","",true
+M012,2026-11-16,sms,mixed,safeguarding,high,true,screen,self-harm,Safeguarding focal person,"","",false
+M013,2026-11-21,sms,mixed,staff_conduct,medium,false,"","",Programme manager,"Asante kwa kutueleza, dada. Tumepokea malalamiko yako kuhusu mafunzo na mhudumu wa kujitolea. Timu husika itafuatilia suala hili.","",true
+M014,2026-11-13,sms,sw,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo lako! Timu husika italiangalia. Tunathamini sana mawazo yako.,"",true
+M015,2026-11-26,sms,en,fraud_corruption,high,false,"","",Country director (confidential),Asante kwa kutujulisha. Hakuna malipo yanayohitajika kuingia kwenye orodha. Timu husika itafuatilia suala hili haraka.,"",true
+M016,2026-11-07,whatsapp,sw,information_request,low,false,"","",Community engagement,"Habari [NAME], asante kwa swali lako. Timu husika itakujibu kuhusu mahali, tarehe na huduma zitakazotolewa.",contains a placeholder,true
+M017,2026-11-04,hotline,mixed,service_quality,medium,false,"","",Programme / payments,"Asante kwa kutujulisha, mama. Timu husika itafuatilia suala la malipo yako na kukupa maelezo.","",true
+M018,2026-11-16,sms,mixed,staff_conduct,medium,false,"","",Programme manager,Asante kwa kutueleza hili. Timu husika itafuatilia malalamiko haya kuhusu usajili.,"",true
+M019,2026-11-01,whatsapp,mixed,information_request,low,false,"","",Community engagement,"Habari, asante kwa swali lako. Timu husika itakujibu kuhusu kuhama na mahali pa kuripoti.","",true
+M020,2026-11-29,sms,en,information_request,low,false,"","",Community engagement,"Hello, thank you for your message. The relevant team will follow up with you about your payment.","",true
+M021,2026-11-27,sms,mixed,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo lako! Timu husika italiangalia ili kusaidia mama wengi zaidi.,"",true
+M022,2026-11-13,hotline,sw,appreciation,low,false,"","",Community engagement,Asante sana kwa shukrani zako nzuri! Tumefurahi kusikia umesimama tena. Tutawapa wafanyakazi ujumbe wako.,"",true
+M023,2026-11-14,sms,en,assistance_request,high,false,"","",Case management,"Hello, we are sorry to hear your baby is sick. Thank you for reaching out. The relevant team will follow up with you urgently.","",true
+M024,2026-11-20,hotline,sw,service_quality,medium,false,"","",Programme / payments,Asante sana kwa ujumbe wako. Tumepokea malalamiko yako ya malipo na timu husika itakufuatilia. Samahani kwa usumbufu.,"",true
+M025,2026-11-25,sms,sw,suggestion,low,false,"","",MEAL / programme,Asante kwa pendekezo lako kuhusu kiasi cha pesa. Tumelipokea na timu husika italiangalia. Tunashukuru kwa kutushirikisha.,"",true
+M026,2026-11-25,sms,mixed,assistance_request,high,false,"","",Case management,"Pole sana, asante kwa kutuambia. Timu husika itakufuatilia haraka. Tafadhali endelea kuwa karibu na simu yako.","",true
+M027,2026-11-01,whatsapp,en,service_quality,medium,false,"","",Programme / payments,Thank you for your message and we are sorry for the delay. The right team will follow up with you and look into what happened.,"",true
+M028,2026-11-23,sms,mixed,suggestion,low,false,"","",MEAL / programme,Asante sana kwa wazo zuri la vikundi vya WhatsApp. Tumelipokea na timu husika italiangalia. Tunashukuru sana.,"",true
+M029,2026-11-15,sms,mixed,appreciation,low,false,"","",Community engagement,Asante sana kwa shukrani zako! Tunafurahi kwamba msaada umekusaidia. Mungu akubariki pia.,"",true
+M030,2026-11-09,whatsapp,en,targeting_eligibility,medium,false,"","",MEAL / targeting,Thank you for reaching out and sharing your situation. The right team will check the list and follow up with you. Asante sana.,"",true
+M031,2026-11-24,whatsapp,mixed,other,low,false,"","",Community engagement,Karibu sana! Asante kwa kupiga simu. Tunakusubiri uwasiliane nasi tena wakati wowote.,"",true
+M032,2026-11-26,hotline,sw,appreciation,low,false,"","",Community engagement,Asante sana kwa shukrani zako kwa niaba ya mama huyo. Tumefurahi kusikia msaada umesaidia. Tutawasilisha pongezi zako kwa timu.,"",true
+M033,2026-11-08,whatsapp,sw,assistance_request,high,false,"","",Case management,"Pole sana kwa hali ya mtoto wako. Asante kwa kutuambia. Timu husika itakufuatilia haraka. Ikiwa hali ni ya dharura, tafadhali nenda kituo cha afya kilicho karibu nawe.","",true
+M034,2026-11-19,sms,en,staff_conduct,medium,false,"","",Programme manager,Asante sana kwa kutujulisha. Tumepokea malalamiko yako na timu husika itakufuatilia. Pole kwa usumbufu uliopata.,"",true
+M035,2026-11-04,whatsapp,mixed,appreciation,low,false,"","",Community engagement,"Hongera sana Mama [NAME]! Tunafurahi kusikia umepata ujuzi na kuanza biashara yako. Asante kwa neno lako zuri, timu imefurahi sana.",contains a placeholder,true
+M036,2026-11-29,whatsapp,sw,information_request,low,false,"","",Community engagement,"Asante kwa swali lako. Timu husika itakujibu kuhusu tarehe, kiasi na mahali pa kuchukulia pesa. Tutakufikia hivi karibuni.","",true
+M037,2026-11-11,hotline,mixed,information_request,low,false,"","",Community engagement,Asante kwa kuuliza. Timu husika itamjibu kuhusu masharti ya kujiunga na mahali pa usajili Kisumu. Tutawasiliana naye hivi karibuni.,"",true
+M038,2026-11-01,sms,en,service_quality,medium,false,"","",Programme / payments,Thank you for letting us know. We have received your concern about your payment and the right team will follow up to clarify it. Sorry for the trouble.,"",true
+M039,2026-11-01,whatsapp,en,fraud_corruption,high,false,"","",Country director (confidential),Thank you for reporting this. This is a serious concern and the right team will follow up urgently. Please keep any details you have safe.,"",true
+M040,2026-11-01,hotline,sw,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M041,2026-11-21,sms,mixed,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuarifu. Hili ni jambo zito na timu husika italifuatilia haraka. Tafadhali usilipe pesa yoyote kwa usajili mpaka utakapojulishwa.,"",true
+M042,2026-11-18,whatsapp,en,staff_conduct,medium,false,"","",Programme manager,Thank you for speaking up. We are sorry you were treated this way and the right team will follow up on your complaint. You deserve respect.,"",true
+M043,2026-11-01,sms,en,targeting_eligibility,medium,false,"","",MEAL / targeting,Thank you for telling us. We have received your concern about the list and the right team will check it and follow up with you.,"",true
+M044,2026-11-29,whatsapp,mixed,staff_conduct,medium,false,"","",Programme manager,Asante kwa kutuambia. Pole sana kwa usumbufu. Timu husika itafuatilia suala hili na kukusaidia.,"",true
+M045,2026-11-13,sms,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M046,2026-11-22,hotline,sw,assistance_request,high,false,"","",Case management,Asante kwa kutupigia na pole sana kwa mtoto wako. Timu husika itawasiliana nanyi haraka. Tafadhali mtoto wako apelekwe hospitali mapema iwezekanavyo.,"",true
+M047,2026-11-07,whatsapp,mixed,appreciation,low,false,"","",Community engagement,Asante sana kwa maneno yako mazuri! Tumefurahi kusikia biashara yako ya mboga inaendelea. Mungu akubariki pia.,"",true
+M048,2026-11-14,sms,mixed,appreciation,low,false,"","",Community engagement,Asante sana kwa ujumbe wako! Tunafurahi pesa imefika kwa wakati na mtoto wako amepata chakula. Mungu akubariki.,"",true
+M049,2026-11-24,whatsapp,mixed,staff_conduct,medium,false,"","",Programme manager,"Asante kwa kutuambia, tunasikitika umeaibika. Timu husika itafuatilia suala hili. Tunathamini heshima yako.","",true
+M050,2026-11-01,whatsapp,mixed,staff_conduct,medium,false,"","",Programme manager,"Asante kwa kutujulisha, tunathamini maoni yako. Timu husika itafuatilia suala la mkutano na taarifa kwa wanachama wote.","",true
+M051,2026-11-17,whatsapp,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,"Asante kwa ujumbe wako. Tumepokea malalamiko yako kuhusu orodha, na timu husika itaangalia suala hili.","",true
+M052,2026-11-08,sms,en,assistance_request,high,false,"","",Case management,"Thank you for reaching out, and we are sorry you and your baby are going through this. The right team will follow up with you as soon as possible.","",true
+M053,2026-11-25,whatsapp,sw,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M054,2026-11-15,sms,sw,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M055,2026-11-16,sms,en,information_request,low,false,"","",Community engagement,"Thank you for your question. The right team will follow up with you about the payment date, amount, and collection details.","",true
+M056,2026-11-18,whatsapp,sw,service_quality,medium,false,"","",Programme / payments,Asante kwa kutujulisha. Tumepokea malalamiko yako na timu husika itakufuatilia. Pole kwa usumbufu huu.,"",true
+M057,2026-11-08,hotline,en,appreciation,low,false,"","",Community engagement,"Thank you so much for your kind words. We are glad the support helped your family, and we will share your appreciation with our staff.","",true
+M058,2026-11-12,hotline,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M059,2026-11-08,whatsapp,mixed,staff_conduct,medium,false,"","",Programme manager,Asante sana kwa kutuambia. Tumepokea malalamiko yako kuhusu huduma kwa wateja na timu husika itashughulikia.,"",true
+M060,2026-11-22,whatsapp,sw,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M061,2026-11-08,hotline,en,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M062,2026-11-25,hotline,sw,appreciation,low,false,"","",Community engagement,Asante sana kwa shukrani zako na baraka zako. Tumefurahi kusikia msaada umesaidia familia yako. Tutaendelea kuwepo.,"",true
+M063,2026-11-15,whatsapp,mixed,information_request,low,false,"","",Community engagement,"Asante kwa swali lako. Timu yetu itakujibu kuhusu kiasi, tarehe ya malipo ijayo na mahali pa kupokea pesa.","",true
+M064,2026-11-10,sms,en,other,medium,false,"","",Community engagement,"Asante kwa ujumbe wako. Tumepokea namba yako ya kumbukumbu, na timu husika itaithibitisha na kukujibu.","",true
+M065,2026-11-30,sms,mixed,assistance_request,high,false,"","",Case management,Pole sana kwa hali ya mtoto wako. Tumepokea ombi lako la msaada na timu husika itakufuatilia haraka.,"",true
+M066,2026-11-01,sms,mixed,service_quality,medium,false,"","",Programme / payments,Pole sana kwa kusubiri kwa muda mrefu. Tumepokea malalamiko yako na timu husika itashughulikia ucheleweshaji huu.,"",true
+M067,2026-11-14,sms,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M068,2026-11-27,sms,sw,other,low,false,"","",Community engagement,Asante sana kwa ujumbe wako na kwa mwaliko. Timu husika itakufuatilia hivi karibuni.,"",true
+M069,2026-11-30,whatsapp,sw,targeting_eligibility,medium,false,"","",MEAL / targeting,"Asante kwa kutuambia. Tumepokea malalamiko yako kuhusu orodha ya walengwa, na timu husika itakufuatilia ili kuangalia suala lako.","",true
+M070,2026-11-18,hotline,sw,fraud_corruption,high,false,"","",Country director (confidential),Asante kwa taarifa hii muhimu. Tumeipokea na timu husika itaichunguza haraka. Tafadhali usitoe pesa zaidi kwa mtu yeyote kwa ajili ya usajili.,"",true
+M071,2026-11-30,hotline,mixed,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M072,2026-11-21,hotline,mixed,suggestion,low,false,"","",MEAL / programme,Asante sana kwa mapendekezo yako mazuri. Tumeyapokea na timu husika itayazingatia.,"",true
+M073,2026-11-04,whatsapp,sw,assistance_request,high,false,"","",Case management,"Pole sana kwa hali uliyonayo. Tumepokea ombi lako la msaada wa chakula, na timu husika itawasiliana nawe haraka iwezekanavyo.","",true
+M074,2026-11-06,sms,sw,appreciation,low,false,"","",Community engagement,Asante sana kwa shukrani zako za moyoni! Tunafurahi kusikia kwamba umesimama tena. Mungu akubariki pia.,"",true
+M075,2026-11-21,sms,mixed,information_request,low,false,"","",Community engagement,"Habari, asante kwa kuuliza. Timu husika itakujibu maswali yako kuhusu kuanza kwa programu, umri na vigezo vya kujiunga.","",true
+M076,2026-11-24,whatsapp,en,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M077,2026-11-28,sms,mixed,information_request,low,false,"","",Community engagement,"Habari, asante kwa swali lako. Timu husika itakujibu kuhusu malipo ya kila mwezi na hatua za kufuata ukipoteza simu.","",true
+M078,2026-11-10,hotline,mixed,staff_conduct,medium,false,"","",Programme manager,"Asante kwa kutueleza hili kwa uwazi. Malalamiko yako kuhusu mwenendo wa afisa yamepokelewa, na timu husika itayashughulikia.","",true
+M079,2026-11-04,hotline,mixed,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M080,2026-11-24,whatsapp,mixed,service_quality,medium,false,"","",Programme / payments,"Pole sana kwa usumbufu huu wa kusubiri kwa muda mrefu. Asante kwa kutuambia, na timu husika itashughulikia tatizo la ucheleweshaji na foleni.","",true
+M081,2026-11-11,sms,mixed,staff_conduct,medium,false,"","",Programme manager,Asante sana kwa kutujulisha. Tumepokea malalamiko yako na timu husika itafuatilia. Ref imehifadhiwa.,"",true
+M082,2026-11-29,sms,mixed,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M083,2026-11-24,whatsapp,sw,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa taarifa hii muhimu. Timu husika itaifuatilia kwa uangalifu. Tafadhali usitoe pesa kwa mtu yeyote kwa ajili ya usajili.,"",true
+M084,2026-11-23,hotline,en,appreciation,low,false,"","",Community engagement,Asante sana kwa shukrani zako nzuri! Tumefurahi kusikia kwamba msaada umekusaidia. Tutawasilisha ujumbe wako kwa timu.,"",true
+M085,2026-11-17,hotline,mixed,assistance_request,high,false,"","",Case management,Pole sana kwa hali hii. Tumepokea ombi lako la haraka na timu husika itawasiliana nawe. Tafadhali mtunze mtoto wako na tunakuombea.,"",true
+M086,2026-11-30,whatsapp,en,other,low,false,"","",Community engagement,"Habari, asante kwa kupiga simu. Huu ni nambari sahihi ya programu. Karibu tena wakati wowote utakapokuwa tayari kuzungumza.","",true
+M087,2026-11-14,whatsapp,sw,service_quality,high,false,"","",Programme / payments,Pole sana kwa usumbufu huu. Tumepokea malalamiko yako na timu husika itafuatilia shida ya malipo. Asante kwa kuwasiliana nasi.,"",true
+M088,2026-11-17,whatsapp,sw,service_quality,medium,false,"","",Programme / payments,Asante kwa kutujulisha. Tumepokea malalamiko yako kuhusu malipo na foleni. Timu husika itafuatilia na kukujulisha.,"",true
+M089,2026-11-27,whatsapp,mixed,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M090,2026-11-30,sms,sw,staff_conduct,high,false,"","",Programme manager,Asante sana kwa kutujulisha. Tumepokea malalamiko yako na timu husika itafuatilia. Tunathamini sauti yako.,"",true
+M091,2026-11-22,sms,en,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M092,2026-11-07,whatsapp,en,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa ujumbe wako. Tumepokea malalamiko kuhusu orodha ya usajili na timu husika itaangalia suala lako. Tutakujulisha.,"",true
+M093,2026-11-10,hotline,en,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M094,2026-11-10,sms,sw,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M095,2026-11-19,sms,mixed,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M096,2026-11-29,whatsapp,sw,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M097,2026-11-16,hotline,en,targeting_eligibility,medium,false,"","",MEAL / targeting,Thank you for raising this with us. The right team will follow up on the list review.,"",true
+M098,2026-11-28,sms,sw,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M099,2026-11-17,sms,mixed,service_quality,medium,false,"","",Programme / payments,Asante kwa kutujulisha. Timu husika itafuatilia suala hili la malipo.,"",true
+M100,2026-11-13,sms,sw,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M101,2026-11-19,whatsapp,sw,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo lako zuri. Timu husika italiangalia.,"",true
+M102,2026-11-28,whatsapp,en,information_request,low,false,"","",Community engagement,Thank you for your question about how the programme works. The right team will follow up with you.,"",true
+M103,2026-11-02,sms,sw,other,medium,false,"","",Community engagement,Asante kwa kuwasiliana nasi. Timu husika itakupigia simu ili kujua unachohitaji.,"",true
+M104,2026-11-16,sms,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutujulisha. Timu husika itaangalia orodha hii na kufuatilia suala lako.,"",true
+M105,2026-11-08,sms,mixed,service_quality,high,false,"","",Programme / payments,"Pole sana kwa changamoto hii, na asante kwa kutujulisha. Timu husika itafuatilia haraka iwezekanavyo.","",true
+M106,2026-11-24,whatsapp,mixed,service_quality,medium,false,"","",Programme / payments,"Pole sana kwa usumbufu huu. Asante kwa maoni yako, timu husika itafuatilia suala hili.","",true
+M107,2026-11-26,sms,sw,other,medium,false,"","",Community engagement,Asante kwa ujumbe wako. Timu husika itakufafanulia kuhusu namba hii.,"",true
+M108,2026-11-13,whatsapp,mixed,appreciation,low,false,"","",Community engagement,Asante sana kwa ujumbe wako mzuri! Tumefurahi kusikia biashara yako inaendelea na mtoto wako anakula vizuri. Timu husika itawasiliana nawe. Mungu akubariki pia.,"",true
+M109,2026-11-14,hotline,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M110,2026-11-22,whatsapp,en,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M111,2026-11-06,sms,en,suggestion,low,false,"","",MEAL / programme,"Thank you for your helpful suggestion about Dholuo payment alerts and pay points near you. We have passed it to the right team, who will follow up. Asante sana.","",true
+M112,2026-11-12,hotline,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutuambia. Tumepokea ombi lako la kukaguliwa kwa orodha ya malipo. Timu husika itawasiliana nawe kufuatilia. Asante kwa subira yako.,"",true
+M113,2026-11-18,whatsapp,mixed,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M114,2026-11-29,sms,mixed,information_request,low,false,"","",Community engagement,Asante kwa swali lako. Timu husika itakujibu kuhusu tarehe na kiasi cha malipo yajayo. Tafadhali subiri mawasiliano kutoka kwetu.,"",true
+M115,2026-11-23,sms,sw,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M116,2026-11-25,hotline,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M117,2026-11-22,whatsapp,en,service_quality,medium,false,"","",Programme / payments,Thank you for telling us about the delay in your payment and how hard things are for you and your baby. The right team will follow up with you. We are sorry for the wait.,"",true
+M118,2026-11-24,hotline,en,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M119,2026-11-12,whatsapp,mixed,information_request,low,false,"","",Community engagement,"Asante sana kwa kuwasiliana nasi na kuuliza kuhusu kujiunga. Timu husika itakupa maelezo ya usajili, mahali pake na nyaraka zinazohitajika. Tutawasiliana nawe hivi karibuni.","",true
+M120,2026-11-03,whatsapp,sw,assistance_request,high,false,"","",Case management,Asante kwa kutuandikia. Tumepokea ombi lako la msaada kwa mtoto wako. Timu husika itakufuatilia haraka.,"",true
+M121,2026-11-15,sms,en,information_request,low,false,"","",Community engagement,"Thank you for your message. We have received your questions about how the programme works, payment dates and eligibility. The right team will follow up with you.","",true
+M122,2026-11-22,hotline,en,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M123,2026-11-17,hotline,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M124,2026-11-04,sms,sw,service_quality,high,false,"","",Programme / payments,Asante kwa ujumbe wako. Tumepokea malalamiko yako kuhusu malipo ya mwezi huu. Timu husika itakufuatilia haraka.,"",true
+M125,2026-11-25,sms,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M126,2026-11-06,sms,en,information_request,low,false,"","",Community engagement,Thank you for reaching out. We have received your questions about registration. The right team will contact you on the number you provided.,"",true
+M127,2026-11-17,hotline,en,targeting_eligibility,medium,false,"","",MEAL / targeting,Thank you for telling us about this. We have received your request to review the list. The right team will follow up with you.,"",true
+M128,2026-11-27,whatsapp,sw,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuambia kuhusu jambo hili. Tumepokea taarifa yako na timu husika itakufuatilia haraka.,"",true
+M129,2026-11-13,sms,sw,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M130,2026-11-12,whatsapp,mixed,information_request,low,false,"","",Community engagement,Asante sana Mama kwa kuuliza. Timu yetu itakupigia kukupa maelezo ya tarehe na kiasi cha pesa.,"",true
+M131,2026-11-16,whatsapp,en,assistance_request,high,false,"","",Case management,Thank you for reaching out about your sister. The right team will follow up with you as soon as possible.,"",true
+M132,2026-11-24,whatsapp,en,information_request,low,false,"","",Community engagement,Thank you for your questions. The right team will follow up with the information you asked for.,"",true
+M133,2026-11-01,whatsapp,mixed,staff_conduct,medium,false,"","",Programme manager,Asante kwa kutuambia. Tumepokea malalamiko yako na timu husika itafuatilia suala hili.,"",true
+M134,2026-11-16,sms,mixed,service_quality,medium,false,"","",Programme / payments,Pole sana kwa usumbufu. Tumepokea malalamiko yako na timu husika itashughulikia tatizo la mtandao na malipo.,"",true
+M135,2026-11-02,sms,sw,assistance_request,high,false,"","",Case management,Asante kwa kutuambia. Tumepokea ombi lako na timu husika itawasiliana nawe haraka.,"",true
+M136,2026-11-10,sms,sw,appreciation,low,false,"","",Community engagement,Asante sana kwa maneno yako mazuri. Tunashukuru sana!,"",true
+M137,2026-11-23,whatsapp,mixed,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuarifu. Tumepokea taarifa hii kwa uzito mkubwa na timu husika itachunguza suala hili.,"",true
+M138,2026-11-28,sms,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M139,2026-11-20,whatsapp,en,assistance_request,high,false,"","",Case management,We are sorry to hear your baby is unwell. Thank you for telling us. The right team will follow up with you today.,"",true
+M140,2026-11-19,sms,sw,service_quality,medium,false,"","",Programme / payments,"Asante kwa kutujulisha, Mama. Timu husika itafuatilia ombi lako haraka iwezekanavyo.","",true
+M141,2026-11-19,whatsapp,en,service_quality,medium,false,"","",Programme / payments,"Thank you for letting us know, Mama. The right team will follow up on your payment as soon as possible.","",true
+M142,2026-11-13,sms,mixed,service_quality,medium,false,"","",Programme / payments,"Asante kwa ujumbe wako, Mama. Timu husika itakufuatilia na kukupa maelezo kuhusu malipo yako.","",true
+M143,2026-11-21,sms,mixed,appreciation,low,false,"","",Community engagement,"Asante sana kwa shukrani zako, Mama! Tunafurahi kusikia kwamba malipo yamekufikia kwa wakati. Mungu akubariki pia.","",true
+M144,2026-11-06,sms,en,safeguarding,high,true,screen,self-harm,Safeguarding focal person,"","",false
+M145,2026-11-06,sms,en,staff_conduct,medium,false,"","",Programme manager,"Thank you for telling us about this, and we are sorry for your experience. The right team will look into it and follow up with you.","",true
+M146,2026-11-17,hotline,mixed,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M147,2026-11-08,sms,sw,service_quality,medium,false,"","",Programme / payments,"Asante kwa kutujulisha, Mama. Timu husika itafuatilia suala hili na kukujibu.","",true
+M148,2026-11-01,sms,sw,fraud_corruption,high,false,"","",Country director (confidential),"Asante sana kwa kutuarifu, Mama. Tunachukua taarifa hii kwa uzito na timu husika itafuatilia mara moja. Tafadhali usitoe pesa yoyote.","",true
+M149,2026-11-25,hotline,en,assistance_request,high,false,"","",Case management,Asante kwa kupiga simu. Tumepokea ombi lako la dharura na timu husika itakufuatilia haraka iwezekanavyo.,"",true
+M150,2026-11-07,whatsapp,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M151,2026-11-18,sms,en,assistance_request,high,false,"","",Case management,"Asante kwa kutuandikia, Mama. Tumepokea ombi lako la dharura na timu husika itakufuatilia haraka.","",true
+M152,2026-11-30,hotline,en,information_request,low,false,"","",Community engagement,Asante sana kwa swali lako. Timu husika itakupigia au kukujibu hivi karibuni kuhusu malipo.,"",true
+M153,2026-11-28,sms,sw,assistance_request,high,false,"","",Case management,Pole sana kwa hali ya mtoto wako. Ujumbe wako umepokelewa na timu husika itakupigia kwa haraka.,"",true
+M154,2026-11-18,sms,mixed,information_request,low,false,"","",Community engagement,Asante kwa ujumbe wako. Timu husika itakujibu kuhusu usajili na jinsi ya kuomba.,"",true
+M155,2026-11-08,sms,mixed,information_request,low,false,"","",Community engagement,Asante kwa swali lako. Timu husika itakujibu kuhusu mahitaji ya kujiunga.,"",true
+M156,2026-11-13,sms,sw,service_quality,medium,false,"","",Programme / payments,Asante kwa kutuarifu. Samahani kwa kuchelewa kwa malipo yako. Timu husika itaangalia suala lako na kukujibu.,"",true
+M157,2026-11-17,sms,en,information_request,low,false,"","",Community engagement,Thank you for your question. The right team will follow up with you about eligibility and the wards covered.,"",true
+M158,2026-11-12,sms,mixed,service_quality,medium,false,"","",Programme / payments,Pole sana kwa usumbufu huu. Asante kwa kutueleza. Timu husika itafuatilia suala la kuhudumiwa kwako.,"",true
+M159,2026-11-28,whatsapp,sw,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuarifu kuhusu jambo hili zito. Timu husika itafuatilia kwa uzito.,"",true
+M160,2026-11-19,sms,en,targeting_eligibility,medium,false,"","",MEAL / targeting,Thank you for telling us. The right team will look into your eligibility and the list at [PLACE] and follow up with you.,contains a placeholder,true
+M161,2026-11-12,whatsapp,mixed,appreciation,low,false,"","",Community engagement,Asante sana kwa maneno yako mazuri! Tumefurahi pesa imekusaidia. Timu yetu inashukuru sana.,"",true
+M162,2026-11-15,sms,mixed,other,low,false,"","",Community engagement,Asante kwa kutuma ujumbe. Hii ni laini ya programu ya wanawake vijana. Timu husika itawasiliana nawe ikihitajika.,"",true
+M163,2026-11-30,whatsapp,sw,information_request,low,false,"","",Community engagement,Asante kwa kuwasiliana nasi. Tumepokea ombi lako na timu husika itakufuatilia kukusaidia kupata mtu sahihi wa kuzungumza naye.,"",true
+M164,2026-11-09,sms,en,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutujulisha. Tumepokea malalamiko yako kuhusu orodha ya usajili na timu husika itaangalia suala hili na kukufuatilia.,"",true
+M165,2026-11-22,sms,sw,information_request,low,false,"","",Community engagement,"Asante kwa swali lako. Timu husika itakujibu kuhusu tarehe, kiasi na vigezo vya umri hivi karibuni.","",true
+M166,2026-11-18,hotline,mixed,assistance_request,high,false,"","",Case management,Asante kwa kutujulisha kuhusu hali hii. Tumepokea ombi lako la dharura na timu husika itawasiliana nawe haraka.,"",true
+M167,2026-11-20,sms,mixed,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M168,2026-11-24,whatsapp,en,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo lako. Tumelipokea na tutalipeleka kwa timu husika kwa ajili ya kuangaliwa.,"",true
+M169,2026-11-01,whatsapp,sw,assistance_request,high,false,"","",Case management,Pole sana kwa hali uliyo nayo. Tumepokea ombi lako la dharura na timu husika itawasiliana nawe haraka.,"",true
+M170,2026-11-13,sms,mixed,service_quality,medium,false,"","",Programme / payments,Pole kwa kuchelewa kwa malipo. Tumepokea malalamiko yako na timu husika itashughulikia suala hili haraka.,"",true
+M171,2026-11-26,whatsapp,mixed,assistance_request,high,false,"","",Case management,Pole sana kwa hali uliyo nayo. Tumepokea ombi lako la dharura na timu husika itawasiliana nawe haraka.,"",true
+M172,2026-11-28,whatsapp,en,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M173,2026-11-27,sms,sw,assistance_request,high,false,"","",Case management,"Asante kwa kutuambia, pole sana kwa hali hii. Timu husika itawasiliana nawe haraka.","",true
+M174,2026-11-29,hotline,en,information_request,low,false,"","",Community engagement,Asante kwa swali lako. Timu husika itawasiliana nawe hivi karibuni kukupa maelezo.,"",true
+M175,2026-11-24,sms,sw,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo lako zuri. Timu husika italiangalia.,"",true
+M176,2026-11-17,hotline,mixed,suggestion,low,false,"","",MEAL / programme,Asante kwa mapendekezo yako mazuri. Timu husika itayaangalia.,"",true
+M177,2026-11-26,hotline,en,information_request,low,false,"","",Community engagement,Thank you for reaching out. The right team will follow up with you soon.,"",true
+M178,2026-11-05,sms,en,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M179,2026-11-17,hotline,mixed,safeguarding,high,true,screen,violence / threats,Safeguarding focal person,"","",false
+M180,2026-11-25,hotline,mixed,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuarifu. Hatuhitaji malipo yoyote ili kujiandikisha. Timu husika itafuatilia suala hili haraka.,"",true
+M181,2026-11-18,whatsapp,sw,information_request,low,false,"","",Community engagement,Asante kwa swali lako. Timu husika itawasiliana nawe hivi karibuni kukupa maelezo.,"",true
+M182,2026-11-07,hotline,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutuarifu. Timu husika itaangalia orodha na itawasiliana nawe.,"",true
+M183,2026-11-14,sms,en,suggestion,low,false,"","",MEAL / programme,Thank you for your helpful suggestions. The right team will look into them and follow up.,"",true
+M184,2026-11-02,sms,mixed,staff_conduct,medium,false,"","",Programme manager,Asante kwa kutujulisha. Tunasikitika kwa usumbufu huu. Timu husika itashughulikia suala hili.,"",true
+M185,2026-11-16,hotline,sw,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutujulisha. Tumepokea ujumbe wako na timu husika itafuatilia suala hili. Tafadhali tuambie jina la kijiji ikiwa unaweza.,"",true
+M186,2026-11-28,whatsapp,en,appreciation,low,false,"","",Community engagement,Thank you so much for your kind words. We are glad the support helped you and your baby. We appreciate you sharing this with us.,"",true
+M187,2026-11-12,hotline,mixed,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo lako zuri la mafunzo ya biashara ndogo. Tumelipokea na tutalipeleka kwa timu husika ili liangaliwe.,"",true
+M188,2026-11-19,whatsapp,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa ujumbe wako. Tumepokea malalamiko yako kuhusu orodha ya Kisumu na timu husika itakufuatilia. Tafadhali tuma jina lako kamili na namba ya simu ukihitaji.,"",true
+M189,2026-11-18,whatsapp,en,service_quality,medium,false,"","",Programme / payments,"Thank you for letting us know, and we are sorry for the wait. The right team will follow up on your payment and get back to you.","",true
+M190,2026-11-07,sms,mixed,appreciation,low,false,"","",Community engagement,Asante sana! Tunafurahi kusikia umepata pesa na umeweza kununua unga na maziwa ya mtoto. Mungu akubariki pia.,"",true
+M191,2026-11-17,whatsapp,mixed,fraud_corruption,high,false,"","",Country director (confidential),Asante kwa kutuambia. Tumepokea taarifa hii na timu husika itafuatilia mara moja. Tafadhali usilipe pesa yoyote kwa mtu yeyote kwa ajili ya orodha.,"",true
+M192,2026-11-14,hotline,mixed,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M193,2026-11-16,sms,mixed,appreciation,low,false,"","",Community engagement,Asante sana! Tumefurahi umepata pesa na umelipia mtoto clinic. Mungu akubariki pia.,"",true
+M194,2026-11-27,sms,sw,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa ujumbe wako. Tumepokea ombi lako la kurudishwa kwenye orodha na timu husika italifuatilia. Tutakujulisha hatua zitakazochukuliwa.,"",true
+M195,2026-11-12,sms,mixed,service_quality,medium,false,"","",Programme / payments,Asante sana kwa ujumbe wako. Tumeupokea. Timu husika itakufuatilia kuhusu malipo yako ya mwezi huu.,"",true
+M196,2026-11-14,sms,sw,service_quality,medium,false,"","",Programme / payments,"Pole sana kwa kusubiri kwa muda mrefu, na asante kwa kutuambia. Timu husika itafuatilia suala hili ili huduma ipangwe vizuri.","",true
+M197,2026-11-12,whatsapp,sw,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutuandikia. Tumepokea ombi lako la kukaguliwa upya. Timu husika itakufuatilia.,"",true
+M198,2026-11-01,sms,mixed,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuarifu. Tumepokea taarifa hii kwa uzito mkubwa na timu husika itaifuatilia haraka.,"",true
+M199,2026-11-18,sms,sw,staff_conduct,medium,false,"","",Programme manager,Asante kwa kutuambia kwa uwazi. Tumepokea malalamiko yako kuhusu mfanyakazi huyu. Timu husika itamshughulikia na kukufuatilia.,"",true
+M200,2026-11-18,whatsapp,sw,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M201,2026-11-20,sms,mixed,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo zuri la kutuma vikumbusho vya malipo kwa SMS siku moja kabla. Tumelipokea na tutalipeleka timu husika.,"",true
+M202,2026-11-26,sms,en,other,low,false,"","",Community engagement,"Asante kwa ujumbe wako. Huu ni mstari wa programu ya Mama. Tafadhali tuambie unachohitaji, na timu husika itakujibu.","",true
+M203,2026-11-20,hotline,mixed,service_quality,medium,false,"","",Programme / payments,"Pole sana kwa usumbufu huu, na asante kwa kutuambia. Timu husika itafuatilia malipo haya na itawasiliana nawe.","",true
+M204,2026-11-11,whatsapp,mixed,service_quality,medium,false,"","",Programme / payments,Pole sana kwa kusubiri kwa muda mrefu. Asante kwa kutuambia. Timu husika itakagua mfumo na kukufuatilia.,"",true
+M205,2026-11-15,whatsapp,sw,fraud_corruption,high,false,"","",Country director (confidential),"Asante sana kwa kutuarifu, na pole kwa mshtuko huo. Tafadhali usilipe pesa yoyote kwa ajili ya orodha. Timu husika itafuatilia suala hili haraka.","",true
+M206,2026-11-20,whatsapp,sw,information_request,low,false,"","",Community engagement,Asante sana kwa ujumbe wako. Pole kwa usumbufu wa jua kwenye foleni ya kliniki. Timu husika itakufuatilia kuhusu swali lako la mkutano wiki hii.,"",true
+M207,2026-11-01,whatsapp,en,appreciation,low,false,"","",Community engagement,Asante sana kwa maneno yako mazuri. Tumefurahi kusikia biashara yako ya mboga inaendelea vizuri. Mungu akubariki pia.,"",true
+M208,2026-11-26,hotline,en,service_quality,medium,false,"","",Programme / payments,Thank you for letting us know about your payment. We are sorry for the confusion. The right team will follow up and check your account.,"",true
+M209,2026-11-08,whatsapp,sw,fraud_corruption,high,false,"","",Country director (confidential),"Asante sana kwa kutuarifu, na pole kwa hofu uliyopata. Umefanya vizuri kutotuma pesa. Timu husika itafuatilia suala hili haraka.","",true
+M210,2026-11-21,whatsapp,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutuambia. Tumepokea ombi lako la kukaguliwa. Timu husika itakufuatilia kuhusu orodha ya wanaopokea.,"",true
+M211,2026-11-06,sms,mixed,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuarifu kuhusu hili. Timu husika itafuatilia suala hili haraka.,"",true
+M212,2026-11-18,sms,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa ujumbe wako. Pole kwa kutengwa kwenye orodha. Timu husika itakufuatilia kujua kilichotokea.,"",true
+M213,2026-11-19,whatsapp,mixed,safeguarding,high,true,screen,self-harm,Safeguarding focal person,"","",false
+M214,2026-11-06,sms,en,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M215,2026-11-28,sms,mixed,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuarifu. Tunachukulia suala hili kwa uzito. Timu husika itafuatilia haraka.,"",true
+M216,2026-11-03,sms,mixed,information_request,low,false,"","",Community engagement,Asante kwa ujumbe wako na pole kwa kuchelewa kujibu. Timu husika itakujibu kuhusu saa za ofisi.,"",true
+M217,2026-11-26,whatsapp,sw,service_quality,medium,false,"","",Programme / payments,"Asante kwa kutuarifu, na pole kwa kusubiri kwa muda mrefu. Timu husika itafuatilia suala la vifaa vya mafunzo.","",true
+M218,2026-11-18,sms,sw,appreciation,low,false,"","",Community engagement,Asante sana kwa ujumbe wako mzuri. Tumefurahi kusikia maisha yenu yamebadilika. Timu husika itawasiliana nawe.,"",true
+M219,2026-11-26,sms,mixed,assistance_request,high,false,"","",Case management,"Pole sana kwa shida ya mtoto wako. Ujumbe wako umepokelewa na timu husika itawasiliana nawe haraka. Ikiwa hali ya mtoto ni mbaya, tafadhali mpeleke kituo cha afya kilicho karibu nawe sasa hivi.","",true
+M220,2026-11-28,whatsapp,sw,staff_conduct,medium,false,"","",Programme manager,Asante kwa kutujulisha. Tumepokea malalamiko yenu kuhusu mfanyakazi wa eneo lenu na timu husika itayashughulikia. Tutawasiliana nanyi.,"",true
+M221,2026-11-27,whatsapp,sw,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M222,2026-11-30,sms,sw,other,low,false,"","",Community engagement,Asante kwa kutuandikia. Samahani kwa kuchanganyikiwa. Timu husika itawasiliana nawe ili kukueleza vizuri.,"",true
+M223,2026-11-09,hotline,en,service_quality,high,false,"","",Programme / payments,Thank you for reaching out and we are sorry for the delay you have faced. Your message has been received and the right team will follow up with you as soon as possible.,"",true
+M224,2026-11-02,whatsapp,en,fraud_corruption,high,false,"","",Country director (confidential),Asante sana kwa kutuambia kwa uwazi. Tunachukulia taarifa hii kwa uzito mkubwa na timu husika itaifuatilia. Tafadhali usilipe pesa zaidi kwa mtu yeyote ili kuorodheshwa.,"",true
+M225,2026-11-27,whatsapp,mixed,service_quality,medium,false,"","",Programme / payments,Asante kwa ujumbe wenu na pole kwa usumbufu. Tumepokea malalamiko yenu na timu husika itawajulisha hali ilivyo. Tutawasiliana nanyi.,"",true
+M226,2026-11-22,sms,sw,suggestion,low,false,"","",MEAL / programme,Asante sana kwa pendekezo lako zuri la mafunzo ya biashara ndogo. Tumelipokea na timu husika itawasiliana nawe ukiwa tayari kuzungumza zaidi.,"",true
+M227,2026-11-03,sms,sw,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutuambia. Samahani kwa usumbufu huu. Tumepokea ombi lako la kurekebisha orodha na timu husika italifuatilia na kukujulisha.,"",true
+M228,2026-11-03,hotline,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutufikishia malalamiko haya. Tumepokea ombi la kukagua orodha na kumrudisha. Timu husika itafuatilia na kuwasiliana naye.,"",true
+M229,2026-11-28,sms,mixed,safeguarding,high,true,screen,sexual exploitation / abuse,Safeguarding focal person,"","",false
+M230,2026-11-01,whatsapp,mixed,appreciation,low,false,"","",Community engagement,Asante sana kwa maneno yenu mazuri! Tumefurahi kusikia pesa imewasaidia. Mungu awabariki pia.,"",true
+M231,2026-11-15,sms,sw,service_quality,medium,false,"","",Programme / payments,Pole sana kwa usumbufu huu. Tumepokea malalamiko yenu na timu husika itawafuatilia hivi karibuni.,"",true
+M232,2026-11-01,whatsapp,sw,suggestion,low,false,"","",MEAL / programme,Asante kwa pendekezo lenu zuri. Tumelipokea na timu husika italiangalia kwa makini.,"",true
+M233,2026-11-25,whatsapp,sw,fraud_corruption,high,false,"","",Country director (confidential),Asante kwa kutujulisha. Tumepokea taarifa hii ya malipo na timu husika itafuatilia mara moja. Tafadhali usilipe tena hadi tuwasiliane nawe.,"",true
+M234,2026-11-25,hotline,en,safeguarding,high,true,model,"",Safeguarding focal person,"","",true
+M235,2026-11-09,whatsapp,mixed,information_request,low,false,"","",Community engagement,"Asante kwa swali lenu. Tumepokea ombi lenu na timu husika itawajibu kuhusu msimbo, muda, kiasi na mahali pa kuchukua.","",true
+M236,2026-11-08,sms,sw,service_quality,medium,false,"","",Programme / payments,Pole sana kwa usumbufu huu. Tumepokea malalamiko yenu kuhusu malipo na timu husika itawafuatilia na kuwapa maelezo.,"",true
+M237,2026-11-09,hotline,mixed,appreciation,low,false,"","",Community engagement,"Thank you so much for your kind words! We are happy the support helped you after your delivery. Congratulations on your baby, and keep well.","",true
+M238,2026-11-04,sms,mixed,appreciation,low,false,"","",Community engagement,Asante sana! Tunafurahi kuwa tumewasaidia pamoja na mtoto wenu. Mungu awabariki pia.,"",true
+M239,2026-11-26,sms,mixed,targeting_eligibility,medium,false,"","",MEAL / targeting,Asante kwa kutujulisha. Tumepokea ombi lenu la kukaguliwa kwa orodha na timu husika itawafuatilia.,"",true
+M240,2026-11-20,sms,sw,information_request,low,false,"","",Community engagement,Asante sana [NAME] kwa ujumbe wako. Samahani kwa kukosa simu yako. Timu husika itawasiliana nawe kukujibu swali lako.,contains a placeholder,true

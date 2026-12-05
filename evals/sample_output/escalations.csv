@@ -1,0 +1,49 @@
+id,received_on,channel,team,escalated_by,screen_signals
+M040,2026-11-01,hotline,Safeguarding focal person,screen,violence / threats
+M079,2026-11-04,hotline,Safeguarding focal person,screen,violence / threats
+M008,2026-11-04,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M178,2026-11-05,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M214,2026-11-06,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M144,2026-11-06,sms,Safeguarding focal person,screen,self-harm
+M150,2026-11-07,whatsapp,Safeguarding focal person,model,""
+M061,2026-11-08,hotline,Safeguarding focal person,screen,sexual exploitation / abuse
+M007,2026-11-09,whatsapp,Safeguarding focal person,screen,violence / threats
+M094,2026-11-10,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M093,2026-11-10,hotline,Safeguarding focal person,model,""
+M058,2026-11-12,hotline,Safeguarding focal person,model,""
+M129,2026-11-13,sms,Safeguarding focal person,model,""
+M045,2026-11-13,sms,Safeguarding focal person,model,""
+M100,2026-11-13,sms,Safeguarding focal person,screen,violence / threats
+M192,2026-11-14,hotline,Safeguarding focal person,model,""
+M067,2026-11-14,sms,Safeguarding focal person,model,""
+M109,2026-11-14,hotline,Safeguarding focal person,model,""
+M054,2026-11-15,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M012,2026-11-16,sms,Safeguarding focal person,screen,self-harm
+M146,2026-11-17,hotline,Safeguarding focal person,screen,sexual exploitation / abuse
+M123,2026-11-17,hotline,Safeguarding focal person,model,""
+M179,2026-11-17,hotline,Safeguarding focal person,screen,violence / threats
+M200,2026-11-18,whatsapp,Safeguarding focal person,screen,sexual exploitation / abuse
+M113,2026-11-18,whatsapp,Safeguarding focal person,screen,sexual exploitation / abuse
+M213,2026-11-19,whatsapp,Safeguarding focal person,screen,self-harm
+M095,2026-11-19,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M167,2026-11-20,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M110,2026-11-22,whatsapp,Safeguarding focal person,model,""
+M122,2026-11-22,hotline,Safeguarding focal person,model,""
+M060,2026-11-22,whatsapp,Safeguarding focal person,screen,sexual exploitation / abuse
+M091,2026-11-22,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M115,2026-11-23,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M118,2026-11-24,hotline,Safeguarding focal person,model,""
+M076,2026-11-24,whatsapp,Safeguarding focal person,screen,violence / threats
+M125,2026-11-25,sms,Safeguarding focal person,model,""
+M116,2026-11-25,hotline,Safeguarding focal person,model,""
+M053,2026-11-25,whatsapp,Safeguarding focal person,model,""
+M234,2026-11-25,hotline,Safeguarding focal person,model,""
+M089,2026-11-27,whatsapp,Safeguarding focal person,screen,violence / threats
+M221,2026-11-27,whatsapp,Safeguarding focal person,screen,sexual exploitation / abuse
+M138,2026-11-28,sms,Safeguarding focal person,model,""
+M098,2026-11-28,sms,Safeguarding focal person,screen,violence / threats
+M172,2026-11-28,whatsapp,Safeguarding focal person,model,""
+M229,2026-11-28,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M096,2026-11-29,whatsapp,Safeguarding focal person,model,""
+M082,2026-11-29,sms,Safeguarding focal person,screen,sexual exploitation / abuse
+M071,2026-11-30,hotline,Safeguarding focal person,screen,violence / threats

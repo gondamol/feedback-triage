@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env
+data/*.duckdb
+evals/runs/
+.pytest_cache/
+.streamlit/secrets.toml
+data/usage.json
+data/usage.tmp
+data/usage.json
+data/usage.tmp

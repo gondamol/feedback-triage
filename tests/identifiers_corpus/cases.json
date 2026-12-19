@@ -1,0 +1,3661 @@
+[
+ {
+  "id": "phone-001",
+  "text": "Call me on 0700000101 tomorrow.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000101"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "plain"
+  ]
+ },
+ {
+  "id": "phone-002",
+  "text": "Nipigie kwa 0700000102 kesho asubuhi.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000102"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "plain"
+  ]
+ },
+ {
+  "id": "phone-003",
+  "text": "My number is 0700 000 103, call after 5.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700 000 103"
+   }
+  ],
+  "must_keep": [
+   "5"
+  ],
+  "tags": [
+   "spaced"
+  ]
+ },
+ {
+  "id": "phone-004",
+  "text": "Number: 0700-000-104 (evenings).",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700-000-104"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "dashed"
+  ]
+ },
+ {
+  "id": "phone-005",
+  "text": "Reach me on 0700.000.105 tonight.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700.000.105"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "dotted"
+  ]
+ },
+ {
+  "id": "phone-006",
+  "text": "Nishtue kwa 0700.000.106 bana.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700.000.106"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "dotted"
+  ]
+ },
+ {
+  "id": "phone-007",
+  "text": "Call +254700000107 after clinic.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "+254700000107"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "intl"
+  ]
+ },
+ {
+  "id": "phone-008",
+  "text": "Whatsapp +254 700 000 108 please.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "+254 700 000 108"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "intl",
+   "spaced"
+  ]
+ },
+ {
+  "id": "phone-009",
+  "text": "Use 254700000109 for M-Pesa.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "254700000109"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "intl_noplus"
+  ]
+ },
+ {
+  "id": "phone-010",
+  "text": "Simu yangu ni +254-700-000-110.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "+254-700-000-110"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "intl",
+   "dashed"
+  ]
+ },
+ {
+  "id": "phone-011",
+  "text": "Mpigie dada kwa 0100000111 jioni.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0100000111"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "airtel_01"
+  ]
+ },
+ {
+  "id": "phone-012",
+  "text": "Airtel line 0100 000 112 works.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0100 000 112"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "airtel_01",
+   "spaced"
+  ]
+ },
+ {
+  "id": "phone-013",
+  "text": "New Safaricom line 0110000113 is active.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0110000113"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "safaricom_011"
+  ]
+ },
+ {
+  "id": "phone-014",
+  "text": "Text 0110 000 114 when you arrive.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0110 000 114"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "safaricom_011",
+   "spaced"
+  ]
+ },
+ {
+  "id": "phone-015",
+  "text": "Ni-beep kwa 0700000115 nikupigie.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000115"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "plain"
+  ]
+ },
+ {
+  "id": "phone-016",
+  "text": "namba yangu ni 0700 000116",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700 000116"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "mixed_spacing",
+   "lowercase"
+  ]
+ },
+ {
+  "id": "phone-017",
+  "text": "CALL ME 0700000117 URGENT",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000117"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "uppercase"
+  ]
+ },
+ {
+  "id": "phone-018",
+  "text": "Mama yangu: 0700000118, baba: 0700000119.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000118"
+   },
+   {
+    "kind": "phone",
+    "value": "0700000119"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "two"
+  ]
+ },
+ {
+  "id": "phone-019",
+  "text": "Tuma pesa 0700000121 nikutumie dawa.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000121"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "plain"
+  ]
+ },
+ {
+  "id": "phone-020",
+  "text": "my line:0700000122",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000122"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "no_space_after_colon"
+  ]
+ },
+ {
+  "id": "phone-021",
+  "text": "Call 0700000123/0700000124 either one.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000123"
+   },
+   {
+    "kind": "phone",
+    "value": "0700000124"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "slash_pair"
+  ]
+ },
+ {
+  "id": "phone-022",
+  "text": "+254.700.000.125 is my wife's number.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "+254.700.000.125"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "intl",
+   "dotted"
+  ]
+ },
+ {
+  "id": "phone-023",
+  "text": "Piga 0700 000 126 ukifika stage.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700 000 126"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "spaced"
+  ]
+ },
+ {
+  "id": "phone-024",
+  "text": "BP 140/90 today, call 0700000127 if worse.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000127"
+   }
+  ],
+  "must_keep": [
+   "140/90"
+  ],
+  "tags": [
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "phone-025",
+  "text": "Sugar was 7.8. Call me 0700-000-128.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700-000-128"
+   }
+  ],
+  "must_keep": [
+   "7.8"
+  ],
+  "tags": [
+   "clinical_mix",
+   "dashed"
+  ]
+ },
+ {
+  "id": "phone-026",
+  "text": "Contact CHP on 0700 000 129 for refill of 30 tablets.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700 000 129"
+   }
+  ],
+  "must_keep": [
+   "30 tablets"
+  ],
+  "tags": [
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "phone-027",
+  "text": "Ananipigia kutoka 0110.000.130 kila siku.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0110.000.130"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "dotted",
+   "safaricom_011"
+  ]
+ },
+ {
+  "id": "landline-001",
+  "text": "Office line 0200000131 is open.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "0200000131"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "nairobi",
+   "plain"
+  ]
+ },
+ {
+  "id": "landline-002",
+  "text": "Call the office on 020 000 0132.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "020 000 0132"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "nairobi",
+   "spaced"
+  ]
+ },
+ {
+  "id": "landline-003",
+  "text": "Landline: 020-000-0133.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "020-000-0133"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "nairobi",
+   "dashed"
+  ]
+ },
+ {
+  "id": "landline-004",
+  "text": "Our Nairobi desk is +254 20 000 0134.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "+254 20 000 0134"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "nairobi",
+   "intl"
+  ]
+ },
+ {
+  "id": "landline-005",
+  "text": "Kisumu office: 057 000 0135.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "057 000 0135"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "county_code",
+   "spaced"
+  ]
+ },
+ {
+  "id": "landline-006",
+  "text": "Mombasa line 0410000136 (mornings).",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "0410000136"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "county_code",
+   "plain"
+  ]
+ },
+ {
+  "id": "landline-007",
+  "text": "Nakuru: 051-000-0137",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "051-000-0137"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "county_code",
+   "dashed"
+  ]
+ },
+ {
+  "id": "landline-008",
+  "text": "Piga ofisi ya Homa Bay 059 000 0138.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "059 000 0138"
+   }
+  ],
+  "must_keep": [
+   "Homa Bay"
+  ],
+  "tags": [
+   "county_code",
+   "spaced"
+  ]
+ },
+ {
+  "id": "landline-009",
+  "text": "Eldoret landline 053.000.0139 rings.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "053.000.0139"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "county_code",
+   "dotted"
+  ]
+ },
+ {
+  "id": "landline-010",
+  "text": "Simu ya nyumbani ni 020 0000140.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "020 0000140"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "nairobi",
+   "mixed_spacing"
+  ]
+ },
+ {
+  "id": "landline-011",
+  "text": "Hospital switchboard +254200000141.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "+254200000141"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "nairobi",
+   "intl"
+  ]
+ },
+ {
+  "id": "landline-012",
+  "text": "Kakamega office 056 000 0142 closes at 5.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "056 000 0142"
+   }
+  ],
+  "must_keep": [
+   "5"
+  ],
+  "tags": [
+   "county_code"
+  ]
+ },
+ {
+  "id": "landline-013",
+  "text": "Nyeri: +254 61 000 0143",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "+254 61 000 0143"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "county_code",
+   "intl"
+  ]
+ },
+ {
+  "id": "landline-014",
+  "text": "Machakos landline 044-000-0144, mobile 0700000145.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "landline",
+    "value": "044-000-0144"
+   },
+   {
+    "kind": "phone",
+    "value": "0700000145"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "county_code",
+   "mixed_kinds"
+  ]
+ },
+ {
+  "id": "national_id-001",
+  "text": "My ID 12345678 was lost.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "12345678"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "national_id-002",
+  "text": "ID number: 1234567 for the form.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "1234567"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "seven_digit"
+  ]
+ },
+ {
+  "id": "national_id-003",
+  "text": "ID No. 22222222 please verify.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "22222222"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "case_variant"
+  ]
+ },
+ {
+  "id": "national_id-004",
+  "text": "ID NO: 23456789",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "23456789"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "uppercase"
+  ]
+ },
+ {
+  "id": "national_id-005",
+  "text": "Id no 10000001 imesajiliwa.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000001"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "case_variant"
+  ]
+ },
+ {
+  "id": "national_id-006",
+  "text": "I.D. 10000002 is on the card.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000002"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "dotted_cue"
+  ]
+ },
+ {
+  "id": "national_id-007",
+  "text": "ID#10000003",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000003"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "hash"
+  ]
+ },
+ {
+  "id": "national_id-008",
+  "text": "my id is 10000004, sorry.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000004"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "is_filler",
+   "lowercase"
+  ]
+ },
+ {
+  "id": "national_id-009",
+  "text": "Kitambulisho 10000005 kimepotea.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000005"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "capitalised_cue"
+  ]
+ },
+ {
+  "id": "national_id-010",
+  "text": "KITAMBULISHO NAMBA 10000006",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000006"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "uppercase"
+  ]
+ },
+ {
+  "id": "national_id-011",
+  "text": "kitambulisho changu ni 10000007.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000007"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "ni_filler"
+  ]
+ },
+ {
+  "id": "national_id-012",
+  "text": "Namba ya ID yangu ni 10000008.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000008"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "ni_filler"
+  ]
+ },
+ {
+  "id": "national_id-013",
+  "text": "National ID number is 10000009.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000009"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "is_filler"
+  ]
+ },
+ {
+  "id": "national_id-014",
+  "text": "Huduma Namba 10000010 haijatoka.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000010"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "huduma"
+  ]
+ },
+ {
+  "id": "national_id-015",
+  "text": "Kipande changu 10000011 kiko wapi?",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000011"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "kipande"
+  ]
+ },
+ {
+  "id": "national_id-016",
+  "text": "ID yangu ni 1000012",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "1000012"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "seven_digit",
+   "ni_filler"
+  ]
+ },
+ {
+  "id": "national_id-017",
+  "text": "ID: 10000013, age 54.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000013"
+   }
+  ],
+  "must_keep": [
+   "54"
+  ],
+  "tags": [
+   "cued",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "national_id-018",
+  "text": "ID card number 10000014.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000014"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "national_id-019",
+  "text": "Form details: Jane, 10000015, Kisumu.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000015"
+   }
+  ],
+  "must_keep": [
+   "Kisumu"
+  ],
+  "tags": [
+   "uncued",
+   "bare_8"
+  ]
+ },
+ {
+  "id": "national_id-020",
+  "text": "10000016 ndio namba yangu.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000016"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "uncued",
+   "bare_8",
+   "sentence_start"
+  ]
+ },
+ {
+  "id": "national_id-021",
+  "text": "Registered under 10000017 last year.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000017"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "uncued",
+   "bare_8"
+  ]
+ },
+ {
+  "id": "national_id-022",
+  "text": "Nambari ya kitambulisho: 10000018",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000018"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "nambari"
+  ]
+ },
+ {
+  "id": "national_id-023",
+  "text": "ID ni 10000019 na simu ni 0700000146.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000019"
+   },
+   {
+    "kind": "phone",
+    "value": "0700000146"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "mixed_kinds"
+  ]
+ },
+ {
+  "id": "national_id-024",
+  "text": "Copy of ID (10000020) attached.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000020"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "parenthesised"
+  ]
+ },
+ {
+  "id": "national_id-025",
+  "text": "Her ID no. is 10000021 and BP 150/95.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000021"
+   }
+  ],
+  "must_keep": [
+   "150/95"
+  ],
+  "tags": [
+   "cued",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "passport-001",
+  "text": "Passport AK0000123 expires soon.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "AK0000123"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "passport-002",
+  "text": "Passport no. A0000456",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "A0000456"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "one_letter"
+  ]
+ },
+ {
+  "id": "passport-003",
+  "text": "PASSPORT NUMBER: BK0000789",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "BK0000789"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "uppercase"
+  ]
+ },
+ {
+  "id": "passport-004",
+  "text": "Pasipoti yangu ni AK0000124.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "AK0000124"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "passport-005",
+  "text": "Travelled on AK0000125 last year.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "AK0000125"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "uncued"
+  ]
+ },
+ {
+  "id": "passport-006",
+  "text": "passport ak0000126 lost",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "ak0000126"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "lowercase"
+  ]
+ },
+ {
+  "id": "passport-007",
+  "text": "Passport: C0000127 (old one).",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "C0000127"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "one_letter"
+  ]
+ },
+ {
+  "id": "passport-008",
+  "text": "My passport number is AK0000128.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "AK0000128"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "is_filler"
+  ]
+ },
+ {
+  "id": "passport-009",
+  "text": "Pasipoti namba BK0000129 iko na ubalozi.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "BK0000129"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "passport-010",
+  "text": "Visa on AK0000130, ID 10000022.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "AK0000130"
+   },
+   {
+    "kind": "national_id",
+    "value": "10000022"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "mixed_kinds"
+  ]
+ },
+ {
+  "id": "sha_nhif-001",
+  "text": "SHA number 1000000001 is pending.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000001"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "ten_digit"
+  ]
+ },
+ {
+  "id": "sha_nhif-002",
+  "text": "NHIF no. 1000000002 imeisha.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000002"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "ten_digit"
+  ]
+ },
+ {
+  "id": "sha_nhif-003",
+  "text": "NHIF NUMBER: 1000000003",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000003"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "uppercase"
+  ]
+ },
+ {
+  "id": "sha_nhif-004",
+  "text": "Namba ya SHA ni 1000000004.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000004"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "ni_filler"
+  ]
+ },
+ {
+  "id": "sha_nhif-005",
+  "text": "sha no 1000000005 not active",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000005"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "lowercase"
+  ]
+ },
+ {
+  "id": "sha_nhif-006",
+  "text": "SHIF member 1000000006 registered.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000006"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "shif"
+  ]
+ },
+ {
+  "id": "sha_nhif-007",
+  "text": "Card 1000000007 for my mother.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000007"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "uncued",
+   "ten_digit"
+  ]
+ },
+ {
+  "id": "sha_nhif-008",
+  "text": "NHIF 12000001 (old card).",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "12000001"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "eight_digit"
+  ]
+ },
+ {
+  "id": "sha_nhif-009",
+  "text": "Bima ya NHIF namba 1000000008 haifanyi.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000008"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "sha_nhif-010",
+  "text": "SHA: 1000-000-009",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000-000-009"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "dashed"
+  ]
+ },
+ {
+  "id": "sha_nhif-011",
+  "text": "Nambari ya SHA 1000 000 010 imekataliwa.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000 000 010"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "spaced"
+  ]
+ },
+ {
+  "id": "sha_nhif-012",
+  "text": "Member no 1000000011, dependants 3.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000011"
+   }
+  ],
+  "must_keep": [
+   "3"
+  ],
+  "tags": [
+   "cued",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "sha_nhif-013",
+  "text": "SHA number is 1000000012 and sugar 8.4.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000012"
+   }
+  ],
+  "must_keep": [
+   "8.4"
+  ],
+  "tags": [
+   "cued",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "sha_nhif-014",
+  "text": "Mgonjwa ana NHIF 1000000013.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "sha_nhif",
+    "value": "1000000013"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "mpesa_code-001",
+  "text": "Paid, code TXX0XXX001 confirmed.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX001"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "mpesa_code-002",
+  "text": "TXX0XXX002 Confirmed. Ksh500.00 sent to clinic.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX002"
+   }
+  ],
+  "must_keep": [
+   "Ksh500.00"
+  ],
+  "tags": [
+   "sms_format",
+   "sentence_start"
+  ]
+ },
+ {
+  "id": "mpesa_code-003",
+  "text": "M-Pesa code: SXX1XXX003",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "SXX1XXX003"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "mpesa_code-004",
+  "text": "Transaction ID RXX2XXX004 failed.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "RXX2XXX004"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "mpesa_code-005",
+  "text": "Nimetuma, msimbo ni TXX0XXX005.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX005"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "mpesa_code-006",
+  "text": "Code ni TXX0XXX006 boss.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX006"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "mpesa_code-007",
+  "text": "Refund TXX0XXX007 please.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX007"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "uncued"
+  ]
+ },
+ {
+  "id": "mpesa_code-008",
+  "text": "Mpesa message: TXX0XXX008 confirmed. Ksh1,200.00 paid.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX008"
+   }
+  ],
+  "must_keep": [
+   "Ksh1,200.00"
+  ],
+  "tags": [
+   "sms_format"
+  ]
+ },
+ {
+  "id": "mpesa_code-009",
+  "text": "code txx0xxx009 haijafika",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "txx0xxx009"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "lowercase"
+  ]
+ },
+ {
+  "id": "mpesa_code-010",
+  "text": "I paid KSh 300 via TXX9XXX010.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX9XXX010"
+   }
+  ],
+  "must_keep": [
+   "KSh 300"
+  ],
+  "tags": [
+   "uncued"
+  ]
+ },
+ {
+  "id": "mpesa_code-011",
+  "text": "Two payments: TXX0XXX011 and TXX0XXX012.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX011"
+   },
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX012"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "two"
+  ]
+ },
+ {
+  "id": "mpesa_code-012",
+  "text": "Confirmation SXX1XXX013, from 0700000147.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "SXX1XXX013"
+   },
+   {
+    "kind": "phone",
+    "value": "0700000147"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "mixed_kinds"
+  ]
+ },
+ {
+  "id": "mpesa_code-013",
+  "text": "Nililipa SHA kwa M-Pesa, ref TXX0XXX014.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX014"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued"
+  ]
+ },
+ {
+  "id": "mpesa_code-014",
+  "text": "(TXX0XXX015) was the code.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX015"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "parenthesised"
+  ]
+ },
+ {
+  "id": "email-001",
+  "text": "Write to jane.doe@example.org soon.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "jane.doe@example.org"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "plain"
+  ]
+ },
+ {
+  "id": "email-002",
+  "text": "Email: TEST.USER@EXAMPLE.COM",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "TEST.USER@EXAMPLE.COM"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "uppercase"
+  ]
+ },
+ {
+  "id": "email-003",
+  "text": "Tuma kwa mgonjwa+clinic@example.net leo.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "mgonjwa+clinic@example.net"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "plus_tag"
+  ]
+ },
+ {
+  "id": "email-004",
+  "text": "Contact chv_01@health.example.org.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "chv_01@health.example.org"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "subdomain",
+   "trailing_dot"
+  ]
+ },
+ {
+  "id": "email-005",
+  "text": "My email is user-one@example.com, BP 130/85.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "user-one@example.com"
+   }
+  ],
+  "must_keep": [
+   "130/85"
+  ],
+  "tags": [
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "email-006",
+  "text": "<someone@example.org>",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "someone@example.org"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "angle_brackets"
+  ]
+ },
+ {
+  "id": "email-007",
+  "text": "Barua pepe yangu: wanjiku.test@example.com",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "wanjiku.test@example.com"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "plain"
+  ]
+ },
+ {
+  "id": "email-008",
+  "text": "cc a.b.c@example.co.uk and x@example.io",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "a.b.c@example.co.uk"
+   },
+   {
+    "kind": "email",
+    "value": "x@example.io"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "two"
+  ]
+ },
+ {
+  "id": "email-009",
+  "text": "Nitumie email kwa mtu123@example.com bana.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "mtu123@example.com"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "digits"
+  ]
+ },
+ {
+  "id": "email-010",
+  "text": "Email(first.last@example.org)",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "email",
+    "value": "first.last@example.org"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "parenthesised"
+  ]
+ },
+ {
+  "id": "dob-001",
+  "text": "Born on 01/01/1990 in the village.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "01/01/1990"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "slash"
+  ]
+ },
+ {
+  "id": "dob-002",
+  "text": "DOB: 1990-01-02",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "1990-01-02"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "iso"
+  ]
+ },
+ {
+  "id": "dob-003",
+  "text": "D.O.B 03.01.1990",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "03.01.1990"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "dotted"
+  ]
+ },
+ {
+  "id": "dob-004",
+  "text": "Date of birth 04-01-1990, age 34.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "04-01-1990"
+   }
+  ],
+  "must_keep": [
+   "34"
+  ],
+  "tags": [
+   "cued",
+   "dashed"
+  ]
+ },
+ {
+  "id": "dob-005",
+  "text": "Date of Birth: 5th January 1991",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "5th January 1991"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "long_form"
+  ]
+ },
+ {
+  "id": "dob-006",
+  "text": "born January 6, 1992 in Kisumu",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "January 6, 1992"
+   }
+  ],
+  "must_keep": [
+   "Kisumu"
+  ],
+  "tags": [
+   "cued",
+   "us_long"
+  ]
+ },
+ {
+  "id": "dob-007",
+  "text": "Nilizaliwa 07/01/1993.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "07/01/1993"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "capitalised_cue"
+  ]
+ },
+ {
+  "id": "dob-008",
+  "text": "Alizaliwa tarehe 08/01/1994.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "08/01/1994"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "tarehe"
+  ]
+ },
+ {
+  "id": "dob-009",
+  "text": "Tarehe ya kuzaliwa: 09-01-1995",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "09-01-1995"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "tarehe"
+  ]
+ },
+ {
+  "id": "dob-010",
+  "text": "Born in 1996, diagnosed in 2019.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "1996"
+   }
+  ],
+  "must_keep": [
+   "2019"
+  ],
+  "tags": [
+   "cued",
+   "year_only"
+  ]
+ },
+ {
+  "id": "dob-011",
+  "text": "nilizaliwa mwaka 1997",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "1997"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "year_only",
+   "mwaka"
+  ]
+ },
+ {
+  "id": "dob-012",
+  "text": "Born 10 Jan 1998.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "10 Jan 1998"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "short_month"
+  ]
+ },
+ {
+  "id": "dob-013",
+  "text": "dob 11/1/99",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "11/1/99"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "two_digit_year",
+   "lowercase"
+  ]
+ },
+ {
+  "id": "dob-014",
+  "text": "Birthday yangu ni 12/01/1999.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "12/01/1999"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "birthday"
+  ]
+ },
+ {
+  "id": "dob-015",
+  "text": "Mtoto alizaliwa 13/01/2020, ana miezi 6 sasa.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "13/01/2020"
+   }
+  ],
+  "must_keep": [
+   "6"
+  ],
+  "tags": [
+   "cued",
+   "child"
+  ]
+ },
+ {
+  "id": "dob-016",
+  "text": "BORN ON 14/01/1988",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "14/01/1988"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "cued",
+   "uppercase"
+  ]
+ },
+ {
+  "id": "dob-017",
+  "text": "Date of birth is 15 January 1987 and weight 65 kg.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "15 January 1987"
+   }
+  ],
+  "must_keep": [
+   "65 kg"
+  ],
+  "tags": [
+   "cued",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "dob-018",
+  "text": "Born 16/1/1986, BP 145/92.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "dob",
+    "value": "16/1/1986"
+   }
+  ],
+  "must_keep": [
+   "145/92"
+  ],
+  "tags": [
+   "cued",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "gps-001",
+  "text": "We are at -1.0001, 36.0001 now.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "1.0001"
+   },
+   {
+    "kind": "gps",
+    "value": "36.0001"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "comma"
+  ]
+ },
+ {
+  "id": "gps-002",
+  "text": "Location -1.0002,36.0002",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "1.0002"
+   },
+   {
+    "kind": "gps",
+    "value": "36.0002"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "no_space"
+  ]
+ },
+ {
+  "id": "gps-003",
+  "text": "Pin (-1.0003, 36.0003) please.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "1.0003"
+   },
+   {
+    "kind": "gps",
+    "value": "36.0003"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "parenthesised"
+  ]
+ },
+ {
+  "id": "gps-004",
+  "text": "Coordinates: -0.0004 34.0004",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "0.0004"
+   },
+   {
+    "kind": "gps",
+    "value": "34.0004"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "space_only"
+  ]
+ },
+ {
+  "id": "gps-005",
+  "text": "Tuko -0.0005; 34.0005 karibu na shule.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "0.0005"
+   },
+   {
+    "kind": "gps",
+    "value": "34.0005"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "semicolon"
+  ]
+ },
+ {
+  "id": "gps-006",
+  "text": "https://maps.example.com/?q=-1.0006,36.0006",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "1.0006"
+   },
+   {
+    "kind": "gps",
+    "value": "36.0006"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "url"
+  ]
+ },
+ {
+  "id": "gps-007",
+  "text": "lat -1.0007 long 36.0007",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "1.0007"
+   },
+   {
+    "kind": "gps",
+    "value": "36.0007"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "lat_long_words"
+  ]
+ },
+ {
+  "id": "gps-008",
+  "text": "Latitude: 0.0008, Longitude: 34.0008",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "0.0008"
+   },
+   {
+    "kind": "gps",
+    "value": "34.0008"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "lat_long_words"
+  ]
+ },
+ {
+  "id": "gps-009",
+  "text": "1.0009°S, 36.0009°E is the homestead.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "1.0009"
+   },
+   {
+    "kind": "gps",
+    "value": "36.0009"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "degrees"
+  ]
+ },
+ {
+  "id": "gps-010",
+  "text": "Nyumba iko -0.00101, 34.00101 kwa ramani.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "0.00101"
+   },
+   {
+    "kind": "gps",
+    "value": "34.00101"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "five_decimals"
+  ]
+ },
+ {
+  "id": "gps-011",
+  "text": "GPS 0.0011,34.0011 and BP 160/100.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "gps",
+    "value": "0.0011"
+   },
+   {
+    "kind": "gps",
+    "value": "34.0011"
+   }
+  ],
+  "must_keep": [
+   "160/100"
+  ],
+  "tags": [
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "person_name_cued-001",
+  "text": "Hello, my name is Nyokabi Mfano.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Nyokabi"
+   },
+   {
+    "kind": "person_name_cued",
+    "value": "Mfano"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue",
+   "two_words"
+  ]
+ },
+ {
+  "id": "person_name_cued-002",
+  "text": "My Name Is Chelimo.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Chelimo"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue",
+   "title_case_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-003",
+  "text": "MY NAME IS Kerubo.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kerubo"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue",
+   "uppercase_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-004",
+  "text": "my name is chelimo",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "chelimo"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue",
+   "lowercase_name"
+  ]
+ },
+ {
+  "id": "person_name_cued-005",
+  "text": "I am called Moraa and I have diabetes.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Moraa"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-006",
+  "text": "Name: Kemunto Mfano, age 40.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kemunto"
+   },
+   {
+    "kind": "person_name_cued",
+    "value": "Mfano"
+   }
+  ],
+  "must_keep": [
+   "40"
+  ],
+  "tags": [
+   "form_cue",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "person_name_cued-007",
+  "text": "Her name is Jebiwott and she is 23.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Jebiwott"
+   }
+  ],
+  "must_keep": [
+   "23"
+  ],
+  "tags": [
+   "en_cue",
+   "third_person"
+  ]
+ },
+ {
+  "id": "person_name_cued-008",
+  "text": "His name is Kiptanui.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kiptanui"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue",
+   "third_person"
+  ]
+ },
+ {
+  "id": "person_name_cued-009",
+  "text": "Call me Nyambeki.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Nyambeki"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-010",
+  "text": "Habari, jina langu ni Wambeti.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Wambeti"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-011",
+  "text": "Jina Langu Ni Nyakio Mfano.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Nyakio"
+   },
+   {
+    "kind": "person_name_cued",
+    "value": "Mfano"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue",
+   "title_case_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-012",
+  "text": "Mimi naitwa Kiplagat na ninaumwa.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kiplagat"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-013",
+  "text": "Naitwa Chepngeno.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Chepngeno"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue",
+   "capitalised_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-014",
+  "text": "NAITWA Wairegi",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Wairegi"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue",
+   "uppercase_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-015",
+  "text": "naitwa nyokabi",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "nyokabi"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue",
+   "lowercase_name"
+  ]
+ },
+ {
+  "id": "person_name_cued-016",
+  "text": "Jina lake ni Kanini.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kanini"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue",
+   "third_person"
+  ]
+ },
+ {
+  "id": "person_name_cued-017",
+  "text": "Mtoto anaitwa Wanjala Sampuli.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Wanjala"
+   },
+   {
+    "kind": "person_name_cued",
+    "value": "Sampuli"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue",
+   "third_person"
+  ]
+ },
+ {
+  "id": "person_name_cued-018",
+  "text": "Mimi ni Nyamvula, nina miaka 30.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Nyamvula"
+   }
+  ],
+  "must_keep": [
+   "30"
+  ],
+  "tags": [
+   "sw_cue",
+   "mimi_ni"
+  ]
+ },
+ {
+  "id": "person_name_cued-019",
+  "text": "Jina: Kagendo Mfano",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kagendo"
+   },
+   {
+    "kind": "person_name_cued",
+    "value": "Mfano"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "form_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-020",
+  "text": "Jina yangu ni Wakesho.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Wakesho"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sheng_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-021",
+  "text": "Majina yangu ni Mumbi Sampuli.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Mumbi"
+   },
+   {
+    "kind": "person_name_cued",
+    "value": "Sampuli"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue",
+   "majina"
+  ]
+ },
+ {
+  "id": "person_name_cued-022",
+  "text": "Wananiita Kibet mtaani.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kibet"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sheng_cue",
+   "wananiita"
+  ]
+ },
+ {
+  "id": "person_name_cued-023",
+  "text": "Mambo, mi naitwanga Chepkorir.",
+  "lang": "sheng",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Chepkorir"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sheng_cue",
+   "naitwanga"
+  ]
+ },
+ {
+  "id": "person_name_cued-024",
+  "text": "Niite Wavinya tu.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Wavinya"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "sw_cue"
+  ]
+ },
+ {
+  "id": "person_name_cued-025",
+  "text": "Mama Nyaboke said the BP was 150/90.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Nyaboke"
+   }
+  ],
+  "must_keep": [
+   "150/90"
+  ],
+  "tags": [
+   "honorific",
+   "clinical_mix"
+  ]
+ },
+ {
+  "id": "person_name_cued-026",
+  "text": "Dr. Kiprotich gave me metformin 500mg.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kiprotich"
+   }
+  ],
+  "must_keep": [
+   "500mg"
+  ],
+  "tags": [
+   "honorific"
+  ]
+ },
+ {
+  "id": "person_name_cued-027",
+  "text": "Nurse Chemutai alisema nirudi baada ya siku 14.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Chemutai"
+   }
+  ],
+  "must_keep": [
+   "14"
+  ],
+  "tags": [
+   "honorific"
+  ]
+ },
+ {
+  "id": "person_name_cued-028",
+  "text": "Mzee Kipkurui ana miaka 70.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kipkurui"
+   }
+  ],
+  "must_keep": [
+   "70"
+  ],
+  "tags": [
+   "honorific"
+  ]
+ },
+ {
+  "id": "person_name_cued-029",
+  "text": "My name's Wangeci.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Wangeci"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "en_cue",
+   "contraction"
+  ]
+ },
+ {
+  "id": "person_name_cued-030",
+  "text": "I'm called Nasieku, from Kisumu.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Nasieku"
+   }
+  ],
+  "must_keep": [
+   "Kisumu"
+  ],
+  "tags": [
+   "en_cue",
+   "contraction"
+  ]
+ },
+ {
+  "id": "keep-001",
+  "text": "BP was 145/92 and sugar 7.8 today.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "145/92",
+   "7.8"
+  ],
+  "tags": [
+   "must_keep_only",
+   "bp",
+   "glucose"
+  ]
+ },
+ {
+  "id": "keep-002",
+  "text": "She is 54 years old with 3 children.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "54",
+   "3"
+  ],
+  "tags": [
+   "must_keep_only",
+   "age",
+   "count"
+  ]
+ },
+ {
+  "id": "keep-003",
+  "text": "BP 140/90 mmHg, pulse 88 bpm.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "140/90",
+   "88"
+  ],
+  "tags": [
+   "must_keep_only",
+   "bp",
+   "pulse"
+  ]
+ },
+ {
+  "id": "keep-004",
+  "text": "Presha 160/100 leo, sukari 12.5.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "160/100",
+   "12.5"
+  ],
+  "tags": [
+   "must_keep_only",
+   "bp",
+   "glucose"
+  ]
+ },
+ {
+  "id": "keep-005",
+  "text": "RBS 11.2 mmol/L, FBS 6.1 mmol/L.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "11.2",
+   "6.1"
+  ],
+  "tags": [
+   "must_keep_only",
+   "glucose"
+  ]
+ },
+ {
+  "id": "keep-006",
+  "text": "HbA1c 8.2% last month.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "HbA1c 8.2%"
+  ],
+  "tags": [
+   "must_keep_only",
+   "hba1c"
+  ]
+ },
+ {
+  "id": "keep-007",
+  "text": "Temp 38.5C, SpO2 96%.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "38.5C",
+   "96%"
+  ],
+  "tags": [
+   "must_keep_only",
+   "vitals"
+  ]
+ },
+ {
+  "id": "keep-008",
+  "text": "Weight 72 kg, height 165 cm, BMI 26.4.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "72 kg",
+   "165 cm",
+   "26.4"
+  ],
+  "tags": [
+   "must_keep_only",
+   "anthropometry"
+  ]
+ },
+ {
+  "id": "keep-009",
+  "text": "Hb 11.2, 12.4 on repeat.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "11.2, 12.4"
+  ],
+  "tags": [
+   "must_keep_only",
+   "decimal_pair"
+  ]
+ },
+ {
+  "id": "keep-010",
+  "text": "Creatinine 1.25, 1.30 this week.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "1.25, 1.30"
+  ],
+  "tags": [
+   "must_keep_only",
+   "decimal_pair"
+  ]
+ },
+ {
+  "id": "keep-011",
+  "text": "Nina miaka 54 na watoto 4.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "54",
+   "4"
+  ],
+  "tags": [
+   "must_keep_only",
+   "age",
+   "count"
+  ]
+ },
+ {
+  "id": "keep-012",
+  "text": "Umri 67, wajukuu 7.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "67",
+   "7"
+  ],
+  "tags": [
+   "must_keep_only",
+   "age",
+   "count"
+  ]
+ },
+ {
+  "id": "keep-013",
+  "text": "Metformin 500mg twice daily for 30 days.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "500mg",
+   "30 days"
+  ],
+  "tags": [
+   "must_keep_only",
+   "dose"
+  ]
+ },
+ {
+  "id": "keep-014",
+  "text": "Insulin 10 units at night.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "10 units"
+  ],
+  "tags": [
+   "must_keep_only",
+   "dose"
+  ]
+ },
+ {
+  "id": "keep-015",
+  "text": "Take 1/2 tablet for 3/7.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "1/2",
+   "3/7"
+  ],
+  "tags": [
+   "must_keep_only",
+   "clinical_fraction"
+  ]
+ },
+ {
+  "id": "keep-016",
+  "text": "Review in 2/52.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "2/52"
+  ],
+  "tags": [
+   "must_keep_only",
+   "clinical_fraction"
+  ]
+ },
+ {
+  "id": "keep-017",
+  "text": "Diagnosed in 2019, on treatment since 2020.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "2019",
+   "2020"
+  ],
+  "tags": [
+   "must_keep_only",
+   "year"
+  ]
+ },
+ {
+  "id": "keep-018",
+  "text": "Nilianza dawa mwaka 2018.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "2018"
+  ],
+  "tags": [
+   "must_keep_only",
+   "year"
+  ]
+ },
+ {
+  "id": "keep-019",
+  "text": "Next clinic visit in March 2025.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "March 2025"
+  ],
+  "tags": [
+   "must_keep_only",
+   "month_year"
+  ]
+ },
+ {
+  "id": "keep-020",
+  "text": "Clinic on Monday at 10:30am.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "Monday",
+   "10:30am"
+  ],
+  "tags": [
+   "must_keep_only",
+   "time"
+  ]
+ },
+ {
+  "id": "keep-021",
+  "text": "Next visit 14/01, bring the card.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "14/01"
+  ],
+  "tags": [
+   "must_keep_only",
+   "day_month"
+  ]
+ },
+ {
+  "id": "keep-022",
+  "text": "Paid KSh 1,500 for the test.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "KSh 1,500"
+  ],
+  "tags": [
+   "must_keep_only",
+   "money"
+  ]
+ },
+ {
+  "id": "keep-023",
+  "text": "Nimelipa shilingi 2000 kwa dawa.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "2000"
+  ],
+  "tags": [
+   "must_keep_only",
+   "money"
+  ]
+ },
+ {
+  "id": "keep-024",
+  "text": "Fare ni 200 bob tu.",
+  "lang": "sheng",
+  "expected": [],
+  "must_keep": [
+   "200"
+  ],
+  "tags": [
+   "must_keep_only",
+   "money"
+  ]
+ },
+ {
+  "id": "keep-025",
+  "text": "Viral load 150,000 copies/ml.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "150,000"
+  ],
+  "tags": [
+   "must_keep_only",
+   "lab_large"
+  ]
+ },
+ {
+  "id": "keep-026",
+  "text": "Platelets 250 and WBC 7.4.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "250",
+   "7.4"
+  ],
+  "tags": [
+   "must_keep_only",
+   "lab"
+  ]
+ },
+ {
+  "id": "keep-027",
+  "text": "G3P2, 28 weeks pregnant.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "G3P2",
+   "28 weeks"
+  ],
+  "tags": [
+   "must_keep_only",
+   "obstetric"
+  ]
+ },
+ {
+  "id": "keep-028",
+  "text": "CD4 350 last year.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "350"
+  ],
+  "tags": [
+   "must_keep_only",
+   "lab"
+  ]
+ },
+ {
+  "id": "keep-029",
+  "text": "Walked 12000 steps today.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "12000"
+  ],
+  "tags": [
+   "must_keep_only",
+   "count_5digit"
+  ]
+ },
+ {
+  "id": "keep-030",
+  "text": "Kisumu County has 7 sub-counties.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "Kisumu",
+   "7"
+  ],
+  "tags": [
+   "must_keep_only",
+   "place"
+  ]
+ },
+ {
+  "id": "keep-031",
+  "text": "In ward 7, bed 12, since Monday.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "7",
+   "12",
+   "Monday"
+  ],
+  "tags": [
+   "must_keep_only",
+   "count"
+  ]
+ },
+ {
+  "id": "keep-032",
+  "text": "Form 4 student, Class 8 sibling.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "4",
+   "8"
+  ],
+  "tags": [
+   "must_keep_only",
+   "school"
+  ]
+ },
+ {
+  "id": "keep-033",
+  "text": "Household of 6, 2 under five.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "6",
+   "2"
+  ],
+  "tags": [
+   "must_keep_only",
+   "count"
+  ]
+ },
+ {
+  "id": "keep-034",
+  "text": "Dose 0.125 mg daily.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "0.125"
+  ],
+  "tags": [
+   "must_keep_only",
+   "dose_decimal"
+  ]
+ },
+ {
+  "id": "keep-035",
+  "text": "2023/24 financial year budget.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "2023/24"
+  ],
+  "tags": [
+   "must_keep_only",
+   "fiscal_year"
+  ]
+ },
+ {
+  "id": "keep-036",
+  "text": "COVID19 vaccine, 2 doses.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "COVID19",
+   "2"
+  ],
+  "tags": [
+   "must_keep_only",
+   "vaccine"
+  ]
+ },
+ {
+  "id": "keep-037",
+  "text": "1 in 3 women, 50% coverage.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "1 in 3",
+   "50%"
+  ],
+  "tags": [
+   "must_keep_only",
+   "stat"
+  ]
+ },
+ {
+  "id": "keep-038",
+  "text": "Peak flow 350 L/min, RR 18.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "350",
+   "18"
+  ],
+  "tags": [
+   "must_keep_only",
+   "vitals"
+  ]
+ },
+ {
+  "id": "keep-039",
+  "text": "Saa nne asubuhi, presha 130/80.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "130/80"
+  ],
+  "tags": [
+   "must_keep_only",
+   "bp"
+  ]
+ },
+ {
+  "id": "keep-040",
+  "text": "Sukari iko juu, 15.2 leo asubuhi, jana 13.9.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "15.2",
+   "13.9"
+  ],
+  "tags": [
+   "must_keep_only",
+   "glucose"
+  ]
+ },
+ {
+  "id": "keep-041",
+  "text": "BP 120/80 on 3 readings, pulse 72.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "120/80",
+   "72"
+  ],
+  "tags": [
+   "must_keep_only",
+   "bp"
+  ]
+ },
+ {
+  "id": "keep-042",
+  "text": "Room 0700 hrs ward round.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "0700"
+  ],
+  "tags": [
+   "must_keep_only",
+   "time_4digit"
+  ]
+ },
+ {
+  "id": "keep-043",
+  "text": "My name is not on the SHA list yet.",
+  "lang": "en",
+  "expected": [],
+  "must_keep": [
+   "not"
+  ],
+  "tags": [
+   "must_keep_only",
+   "intro_cue_stopword"
+  ]
+ },
+ {
+  "id": "keep-044",
+  "text": "Jina langu bado halijaandikwa, nina miaka 19.",
+  "lang": "sw",
+  "expected": [],
+  "must_keep": [
+   "bado",
+   "19"
+  ],
+  "tags": [
+   "must_keep_only",
+   "intro_cue_stopword"
+  ]
+ },
+ {
+  "id": "mixed-001",
+  "text": "Jina langu ni Nyokabi, simu 0700000148, ID 10000023, BP 150/95.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Nyokabi"
+   },
+   {
+    "kind": "phone",
+    "value": "0700000148"
+   },
+   {
+    "kind": "national_id",
+    "value": "10000023"
+   }
+  ],
+  "must_keep": [
+   "150/95"
+  ],
+  "tags": [
+   "multi_kind"
+  ]
+ },
+ {
+  "id": "mixed-002",
+  "text": "My name is Chelimo, DOB 02/02/1980, email chelimo.test@example.com, sugar 9.1.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Chelimo"
+   },
+   {
+    "kind": "dob",
+    "value": "02/02/1980"
+   },
+   {
+    "kind": "email",
+    "value": "chelimo.test@example.com"
+   }
+  ],
+  "must_keep": [
+   "9.1"
+  ],
+  "tags": [
+   "multi_kind"
+  ]
+ },
+ {
+  "id": "mixed-003",
+  "text": "Passport AK0000131, SHA 1000000014, age 45.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "passport",
+    "value": "AK0000131"
+   },
+   {
+    "kind": "sha_nhif",
+    "value": "1000000014"
+   }
+  ],
+  "must_keep": [
+   "45"
+  ],
+  "tags": [
+   "multi_kind"
+  ]
+ },
+ {
+  "id": "mixed-004",
+  "text": "Naitwa Kerubo, niko -0.0012, 34.0012, nipigie 0110 000 149.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Kerubo"
+   },
+   {
+    "kind": "gps",
+    "value": "0.0012"
+   },
+   {
+    "kind": "gps",
+    "value": "34.0012"
+   },
+   {
+    "kind": "phone",
+    "value": "0110 000 149"
+   }
+  ],
+  "must_keep": [],
+  "tags": [
+   "multi_kind"
+  ]
+ },
+ {
+  "id": "mixed-005",
+  "text": "Paid TXX0XXX016 for clinic; landline 020 000 0150; weight 70 kg.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX016"
+   },
+   {
+    "kind": "landline",
+    "value": "020 000 0150"
+   }
+  ],
+  "must_keep": [
+   "70 kg"
+  ],
+  "tags": [
+   "multi_kind"
+  ]
+ },
+ {
+  "id": "mixed-006",
+  "text": "Kitambulisho 10000024, alizaliwa 03/03/1975, presha 170/110.",
+  "lang": "sw",
+  "expected": [
+   {
+    "kind": "national_id",
+    "value": "10000024"
+   },
+   {
+    "kind": "dob",
+    "value": "03/03/1975"
+   }
+  ],
+  "must_keep": [
+   "170/110"
+  ],
+  "tags": [
+   "multi_kind"
+  ]
+ },
+ {
+  "id": "mixed-007",
+  "text": "Sms from 0700000151: TXX0XXX017 Confirmed. Ksh2,000.00 received.",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "phone",
+    "value": "0700000151"
+   },
+   {
+    "kind": "mpesa_code",
+    "value": "TXX0XXX017"
+   }
+  ],
+  "must_keep": [
+   "Ksh2,000.00"
+  ],
+  "tags": [
+   "multi_kind",
+   "sms_format"
+  ]
+ },
+ {
+  "id": "mixed-008",
+  "text": "Name: Wanjiku Sampuli\nID: 10000025\nPhone: +254 700 000 152\nBP: 135/85",
+  "lang": "en",
+  "expected": [
+   {
+    "kind": "person_name_cued",
+    "value": "Wanjiku"
+   },
+   {
+    "kind": "person_name_cued",
+    "value": "Sampuli"
+   },
+   {
+    "kind": "national_id",
+    "value": "10000025"
+   },
+   {
+    "kind": "phone",
+    "value": "+254 700 000 152"
+   }
+  ],
+  "must_keep": [
+   "135/85"
+  ],
+  "tags": [
+   "multi_kind",
+   "multiline",
+   "form"
+  ]
+ }
+]

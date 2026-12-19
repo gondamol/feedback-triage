@@ -1,0 +1,3 @@
+gondamol/kenya-identifiers-corpus@071b1771655f1c50c77c81615970919fd6d2bac4
+# Vendored copy of cases.json, policy.json and runners/pytest_runner.py at this commit.
+# To upgrade: copy the three files from a newer commit, update this line, fix what fails.

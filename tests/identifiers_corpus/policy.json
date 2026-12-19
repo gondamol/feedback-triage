@@ -1,0 +1,21 @@
+{
+  "_comment": "Which identifier kinds each consumer app must redact. A kind not listed for an app is not asserted for that app. must_keep is asserted for every app. See README 'Redaction policy'.",
+  "apps": {
+    "linda-afya": {
+      "where": "On the device before sending, and again on the server (TypeScript)",
+      "redact": ["phone", "landline", "national_id", "passport", "sha_nhif", "mpesa_code", "email", "dob", "gps", "person_name_cued"]
+    },
+    "afya-guide-rag": {
+      "where": "Server, before retrieval, logging, caching or any model call (Python)",
+      "redact": ["phone", "landline", "national_id", "passport", "sha_nhif", "mpesa_code", "email", "dob", "gps", "person_name_cued"]
+    },
+    "feedback-triage": {
+      "where": "Before any model call on citizen feedback (Python)",
+      "redact": ["phone", "landline", "national_id", "passport", "sha_nhif", "mpesa_code", "email", "dob", "gps", "person_name_cued"]
+    },
+    "qual-coding-assistant": {
+      "where": "Before any model call on focus-group / interview transcripts (Python)",
+      "redact": ["phone", "landline", "national_id", "passport", "sha_nhif", "mpesa_code", "email", "dob", "gps", "person_name_cued"]
+    }
+  }
+}

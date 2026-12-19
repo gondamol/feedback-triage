@@ -48,3 +48,43 @@ def test_v2_keeps_common_capitalised_words():
 def test_national_id_and_mpesa_code():
     s = scrub("Namba ya ID 23456789, nilituma pesa code SBK3XY7Q2M jana.")
     assert "23456789" not in s.text and "SBK3XY7Q2M" not in s.text
+
+
+def test_sentence_start_lookback_matches_full_prefix_scan():
+    # The bounded look-behind must give the same answer as searching the whole prefix,
+    # including whitespace runs longer than the window. Synthetic text only.
+    import random
+
+    from feedback_triage.pii import SENTENCE_START, _starts_sentence
+
+    rng = random.Random(7)
+    pieces = [
+        "Word",
+        "word",
+        " ",
+        "  ",
+        "\n",
+        ".",
+        "!",
+        "?",
+        ":",
+        '"',
+        ",",
+        "\t",
+        " " * 250,
+        "x" * 210,
+    ]
+    for _ in range(200):
+        text = "".join(rng.choice(pieces) for _ in range(rng.randint(0, 40)))
+        for pos in range(len(text) + 1):
+            assert _starts_sentence(text, pos) == bool(SENTENCE_START.search(text[:pos])), (
+                text,
+                pos,
+            )
+
+
+def test_long_text_scrub_is_unchanged_and_linear():
+    # A long synthetic transcript: same result as scrubbing the paragraph alone, repeated.
+    para = 'The CHV visited Kisumu ward on Monday. Mama said the clinic was far and Ochieng helped her.   Wanjiku asked. "  Baraka came\n Juma left: Otieno stayed! '
+    one = scrub(para).text
+    assert scrub(para * 500).text == one * 500

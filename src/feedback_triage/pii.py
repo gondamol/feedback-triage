@@ -168,6 +168,19 @@ PERSON_NEXT = re.compile(
 )
 CAP_WORD = re.compile(r"(?<![\w\[])([A-Z][a-z]{2,})(?![\w\]])")
 SENTENCE_START = re.compile(r"(?:^|[.!?:]\s+|\n|\"\s*)$")
+# SENTENCE_START is anchored at the end of the text before a word, and only ever looks at the
+# last non-space character plus the whitespace after it. Searching a bounded tail instead of
+# the whole prefix keeps scrubbing linear in the text length (it was quadratic).
+LOOKBACK = 200
+
+
+def _starts_sentence(text: str, pos: int) -> bool:
+    """SENTENCE_START.search(text[:pos]), without copying and scanning the whole prefix."""
+    lo = max(0, pos - LOOKBACK)
+    if lo and text[lo:pos].isspace():
+        # A whitespace run longer than the window: start just before its first character.
+        lo = max(0, len(text[:pos].rstrip()) - 1)
+    return SENTENCE_START.search(text, lo, pos) is not None
 
 
 def _capitalised(text: str, found: list, vocabulary: set[str]) -> str:
@@ -176,8 +189,7 @@ def _capitalised(text: str, found: list, vocabulary: set[str]) -> str:
         # A word people also write in lowercase in the same transcripts is an ordinary word.
         if word in COMMON_CAPS or word.lower() in vocabulary:
             return word
-        before = text[: m.start()]
-        if SENTENCE_START.search(before) and not PERSON_NEXT.match(text[m.end() :]):
+        if _starts_sentence(text, m.start()) and not PERSON_NEXT.match(text[m.end() :]):
             return word
         found.append(("NAME", word))
         return "[NAME]"
